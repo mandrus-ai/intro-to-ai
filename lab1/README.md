@@ -16,3 +16,12 @@
 2. Включить окружение: .venv\Scripts\activate (macOS и Linux: source .venv/bin/activate)
 3. Установить библиотеки: pip install -r requirements.txt
 4. Открыть notebooks/lab1.ipynb в VS Code и выбрать ядро .venv
+
+## Сравнение VS Code и Colab
+
+| | VS Code | Colab |
+|---|---|---|
+| Версия Python | 3.12.10 | Требуется запуск |
+| Версия pandas | 2.2.3 | Требуется запуск |
+| Где хранятся файлы | На компьютере, в папке проекта lab1 | Во временной файловой системе облачной среды |
+| Что потребовалось для запуска | Python 3.12, VS Code с расширением Jupyter, ядро .venv и зависимости | Ноутбук открыт из GitHub. Для выполнения ячеек требуется вход в Google |
